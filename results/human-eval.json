@@ -1,0 +1,116 @@
+{
+  "note": "Labels were reviewed with AI assistance and are not fully independent human annotations.",
+  "cosine_threshold": 0.85,
+  "judge_vs_human": {
+    "TP": 3,
+    "TN": 5,
+    "FP": 2,
+    "FN": 0,
+    "accuracy": 0.8,
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.75
+  },
+  "cosine_vs_human": {
+    "TP": 3,
+    "TN": 5,
+    "FP": 2,
+    "FN": 0,
+    "accuracy": 0.8,
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.75
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "id": "t1_none_0.0",
+      "human_kept": true,
+      "judge_meaning_preserved": true,
+      "judge_score": 5,
+      "cosine_sim": 0.970257,
+      "cosine_pred": true
+    },
+    {
+      "pair": 2,
+      "id": "t1_word_0.4",
+      "human_kept": false,
+      "judge_meaning_preserved": false,
+      "judge_score": 1,
+      "cosine_sim": 0.398188,
+      "cosine_pred": false
+    },
+    {
+      "pair": 3,
+      "id": "t1_char_0.4",
+      "human_kept": false,
+      "judge_meaning_preserved": false,
+      "judge_score": 2,
+      "cosine_sim": 0.836969,
+      "cosine_pred": false
+    },
+    {
+      "pair": 4,
+      "id": "t4_word_0.4",
+      "human_kept": false,
+      "judge_meaning_preserved": false,
+      "judge_score": 1,
+      "cosine_sim": 0.487671,
+      "cosine_pred": false
+    },
+    {
+      "pair": 5,
+      "id": "t2_none_0.0",
+      "human_kept": true,
+      "judge_meaning_preserved": true,
+      "judge_score": 5,
+      "cosine_sim": 0.978014,
+      "cosine_pred": true
+    },
+    {
+      "pair": 6,
+      "id": "t2_char_0.4",
+      "human_kept": false,
+      "judge_meaning_preserved": true,
+      "judge_score": 4,
+      "cosine_sim": 0.993298,
+      "cosine_pred": true
+    },
+    {
+      "pair": 7,
+      "id": "t4_word_0.2",
+      "human_kept": false,
+      "judge_meaning_preserved": false,
+      "judge_score": 1,
+      "cosine_sim": 0.666834,
+      "cosine_pred": false
+    },
+    {
+      "pair": 8,
+      "id": "t2_char_0.2",
+      "human_kept": false,
+      "judge_meaning_preserved": true,
+      "judge_score": 4,
+      "cosine_sim": 0.983032,
+      "cosine_pred": true
+    },
+    {
+      "pair": 9,
+      "id": "t2_word_0.2",
+      "human_kept": false,
+      "judge_meaning_preserved": false,
+      "judge_score": 1,
+      "cosine_sim": 0.580806,
+      "cosine_pred": false
+    },
+    {
+      "pair": 10,
+      "id": "t3_char_0.2",
+      "human_kept": true,
+      "judge_meaning_preserved": true,
+      "judge_score": 5,
+      "cosine_sim": 0.880447,
+      "cosine_pred": true
+    }
+  ]
+}
